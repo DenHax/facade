@@ -10,6 +10,9 @@ type TV interface {
 	Set3DMode(enabled bool) error
 	IsOn() bool
 	GetName() string
+	GetDisplayFormat() string
+	GetBrightnessMode() string
+	Is3DMode() bool
 }
 
 // BluRayPlayer определяет интерфейс управления Blu-Ray проигрывателем
@@ -23,6 +26,8 @@ type BluRayPlayer interface {
 	LoadDisc(title string) error
 	IsOn() bool
 	GetName() string
+	GetCurrentDisc() string
+	IsPlaying() bool
 }
 
 // Receiver определяет интерфейс управления ресивером с акустической системой
@@ -35,4 +40,6 @@ type Receiver interface {
 	Unmute() error
 	IsOn() bool
 	GetName() string
+	GetVolume() int
+	GetSurroundMode() string
 }

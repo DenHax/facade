@@ -146,3 +146,11 @@ func (b *BluRayPlayer) IsPaused() bool {
 func (b *BluRayPlayer) GetDiscTitle() string {
 	return b.discTitle
 }
+
+// GetCurrentDisc возвращает название текущего диска (алиас для совместимости)
+func (b *BluRayPlayer) GetCurrentDisc() string {
+	if b.discTitle == "" {
+		return ""
+	}
+	return b.discTitle
+}

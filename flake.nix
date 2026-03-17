@@ -40,6 +40,7 @@
             pkgs.disko
             pkgs.go
             pkgs.nodejs_24
+            pkgs.plantuml
           ];
         };
       }
